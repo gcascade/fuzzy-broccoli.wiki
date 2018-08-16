@@ -12,4 +12,3 @@ It's an idle game.
 ## UI
 ## More levels
 ## Custom party member
-## More party member
