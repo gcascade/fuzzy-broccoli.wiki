@@ -6,7 +6,7 @@ It's an idle game.
 ## Party manager
 * Spend points on attributes
 * Change class
-* Class abilities and talents
+* Class abilities and talents: 50%
 
 ## Save/Load
 ## UI
