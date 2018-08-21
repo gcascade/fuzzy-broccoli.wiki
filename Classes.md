@@ -19,12 +19,12 @@ Default class
 * Wizard level 5
 ## Necromancer
 * Wizard level 5
-## HolyKnight
+## Holy Knight
 **Requires**: 
 * Knight level 20
 * Cleric level 10
 * Archer level 5
-## DarkKnight
+## Dark Knight
 **Requires**: 
 * Knight level 20
 * Necromancer level 10
