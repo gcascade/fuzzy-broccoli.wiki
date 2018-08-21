@@ -1,5 +1,16 @@
 ## Squire
-Default class
+**Requires**:
+* Default class
+**Abilities**:
+* Normal Attack
+  * 10 Physical Damage
+  * 0 AP
+  * Default ability
+* Magic Attack
+  * 10 Magic Damage
+  * 2 AP
+  * Learned at level: 2
+  * Cost: 100 CP
 ## Knight
 **Requires**: 
 * Squire level 2
