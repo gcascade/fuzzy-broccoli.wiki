@@ -1,17 +1,17 @@
 ## Squire
-**Requires**:
+### Requirements
 * Default class
-**Abilities**:
-* Normal Attack
+### Abilities
+* **Normal Attack**
   * 10 Physical Damage
   * 0 AP
   * Default ability
-* Magic Attack
+* **Magic Attack**
   * 10 Magic Damage
   * 2 AP
   * Learned at level: 2
   * Cost: 100 CP
-* Apply Bandage
+* **Apply Bandage**
   * 20 Physical Healing
   * 4 AP
   * Learned at level: 5
