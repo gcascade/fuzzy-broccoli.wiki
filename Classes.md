@@ -11,6 +11,11 @@
   * 2 AP
   * Learned at level: 2
   * Cost: 100 CP
+* Apply Bandage
+  * 20 Physical Healing
+  * 4 AP
+  * Learned at level: 5
+  * Cost: 100 CP
 ## Knight
 **Requires**: 
 * Squire level 2
