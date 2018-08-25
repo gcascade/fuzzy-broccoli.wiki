@@ -1,8 +1,11 @@
 Welcome to the fuzzy-broccoli wiki!
 
 This in an idle RPG game.
+
 Beat enemies and level up your characters.
+
 Change your class and spend Class Points (CP) to unlock new abilities.
+
 A level is cleared if you can survive 100 consecutive battles.
 
 # Next steps
