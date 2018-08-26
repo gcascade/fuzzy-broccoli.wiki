@@ -1,6 +1,8 @@
 Welcome to the fuzzy-broccoli wiki!
 
-This in an idle RPG game.
+This is a project I created to learn Python!
+
+This is an idle RPG game.
 
 Beat enemies and level up your characters.
 
@@ -15,7 +17,7 @@ A level is cleared if you can survive 100 consecutive battles.
 * Add more abilities
 ## Save/Load
 * For now, the game is saved to an XML file.
-* Loading not implemented yet
+* The file is loaded when starting the game.
 ## UI
 ## Levels
 * Add a boss at the end of each level
