@@ -10,6 +10,8 @@ Change your class and spend Class Points (CP) to unlock new abilities.
 
 A level is cleared if you can survive 100 consecutive battles.
 
+[How to install](https://github.com/gcascade/fuzzy-broccoli/wiki/How-to-install)
+
 # Next steps
 ## Party manager
 * Add class requirements
