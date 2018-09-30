@@ -22,7 +22,6 @@ A level is cleared if you can survive 100 consecutive battles.
 * The file is loaded when starting the game.
 ## UI
 * UI is being done using PyGame (Basic UI: 70%)
-* Ability list : Hover on an ability display the description of the ability.
 ## Levels
 * Add a boss at the end of each level
 * Clear a level to unlock new ones.
