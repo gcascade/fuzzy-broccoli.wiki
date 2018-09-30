@@ -19,8 +19,9 @@ A level is cleared if you can survive 100 consecutive battles.
 * For now, the game is saved to an XML file.
 * The file is loaded when starting the game.
 ## UI
-* UI is being done using PyGame
+* UI is being done using PyGame (Basic UI: 70%)
 ## Levels
 * Add a boss at the end of each level
 * Clear a level to unlock new ones.
 * More levels
+## Convert the game into an .exe
