@@ -41,4 +41,4 @@ also see [Known Issues](https://github.com/gcascade/fuzzy-broccoli/wiki/Known-is
 * Add options
   * Text speed
   * Combat speed
-## Convert the game into an .exe
+## Convert the game into an .exe [Done: 7 october 2018]
