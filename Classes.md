@@ -18,16 +18,16 @@
   * Cost: 10 CP
 ## Knight
 **Requires**: 
-* Squire level 2
+* Squire level 5
 ## Wizard
 **Requires**: 
-* Squire level 2
+* Squire level 5
 ## Rogue
 **Requires**: 
-* Squire level 4
+* Squire level 8
 ## Archer
 **Requires**: 
-* Squire level 4
+* Squire level 8
 ## Monk
 **Requires**: 
 * Knight level 5
