@@ -59,6 +59,7 @@
 ## Beastmaster
 **Requires**:
 * Archer level 20
-
+## Next class ideas:
+Druid, Paladin, Cultist
 
 
