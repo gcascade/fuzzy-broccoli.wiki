@@ -16,7 +16,7 @@ A level is cleared if you can survive 100 consecutive battles.
 
 also see [Known Issues](https://github.com/gcascade/fuzzy-broccoli/wiki/Known-issues)
 ## Party manager
-* Add class requirements
+* Show current class level on class change screenshot.
 * Implement talents
 * Add more abilities
 ## Save/Load
@@ -24,7 +24,6 @@ also see [Known Issues](https://github.com/gcascade/fuzzy-broccoli/wiki/Known-is
 * The file is loaded when starting the game.
 ## UI
 * UI is being done using PyGame 
-  * Basic UI: 95%, what's left is Class UI
 * Merge Stats, Class, Change Name and Abilities screens on one "See Party Member" screen.
 * Add a "Go Back" button on the following screens:
   * Battle Screen
